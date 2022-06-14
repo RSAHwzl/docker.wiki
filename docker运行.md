@@ -1,3 +1,10 @@
+|功能划分|命令|
+|---|---|
+|环境信息相关|`info version`|
+|系统运维相关|`attach build commit cp diff export images import/save/load inspect kill port pause/unpause ps rm rmi run start/stop/restart tag top wait`|
+|日志信息相关|`events history logs Docker`|
+|Hub服务相关|`login pull/push search`|
+
 # docker run
   run是最常用的命令，他是docker creat和docker start命令的组合，创建容器并启动它。
 1. -i
